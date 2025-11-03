@@ -1,0 +1,44 @@
+<div class="bg-white px-6 sm:py-32 lg:px-8">
+  <div class="mx-auto max-w-lg text-center flex flex-col gap-y-4">
+    <div class="flex-1 overflow-y-auto px-4 py-6 sm:px-6">
+      <h2 id="drawer-title" class="text-lg font-medium text-gray-900">Shopping cart</h2>
+      <div class="mt-8">
+        <div class="flow-root">
+          <ul role="list" class="-my-6 divide-y divide-gray-200">
+            @for (cartItem of cartItems(); track $index) {
+            <li>
+              <app-cart-card-component
+                [name]="cartItem.name"
+                [price]="cartItem.price"
+                [imageUrl]="cartItem.imageUrl"
+                [productId]="cartItem.id"
+                [quantity]="cartItem.quantity"
+                (removeItemEvent)="removeFromCart($event)"
+              ></app-cart-card-component>
+            </li>
+            }@empty {
+            <p class="mt-0.5 text-sm text-gray-500">No items found.</p>
+            }
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-200 px-4 py-6 sm:px-6">
+      <div class="flex justify-between text-base font-medium text-gray-900">
+        <p>Subtotal</p>
+        <p>${{ subTotal() }}</p>
+      </div>
+      <p class="mt-0.5 text-sm text-gray-500">Shipping and taxes calculated at checkout.</p>
+      <div class="mt-6 flex flex-col text-sm justify-center text-center gap-4">
+        <dsg-button [disabled]="!cartItems().length" class="w-full">Checkout</dsg-button>
+        <dsg-button
+          class="font-medium text-indigo-600 hover:text-indigo-500"
+          variant="ghost"
+          (click)="onGoBackShopping()"
+          >Continue Shopping <span aria-hidden="true"> &rarr;</span></dsg-button
+        >
+      </div>
+    </div>
+  </div>
+</div>

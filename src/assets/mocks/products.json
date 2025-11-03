@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "name": "Focus Carry Pouch",
+    "price": 99.99,
+    "imageUrl": "https://tailwindcss.com/plus-assets/img/ecommerce-images/category-page-04-image-card-08.jpg",
+    "description": "Focus Carry Pouch is a sleek and durable pouch designed to keep your essentials organized on the go."
+  },
+  {
+    "id": "2",
+    "name": " Basic Tee",
+    "price": 199.99,
+    "imageUrl": "https://tailwindcss.com/plus-assets/img/ecommerce-images/product-page-01-related-product-01.jpg",
+    "description": "Comfortable cotton t-shirt available in multiple colors."
+  },
+  {
+    "id": "3",
+    "name": "Basic Tee",
+    "price": 49.99,
+    "imageUrl": "https://tailwindcss.com/plus-assets/img/ecommerce-images/product-page-01-related-product-02.jpg",
+    "description": "Comfortable cotton t-shirt available in multiple colors."
+  },
+  {
+    "id": "4",
+    "name": "Basic Tee",
+    "price": 399.99,
+    "imageUrl": "https://tailwindcss.com/plus-assets/img/ecommerce-images/product-page-01-related-product-03.jpg",
+    "description": "Comfortable cotton t-shirt available in multiple colors."
+  },
+  {
+    "id": "5",
+    "name": "Artwork Tee",
+    "price": 89.99,
+    "imageUrl": "https://tailwindcss.com/plus-assets/img/ecommerce-images/product-page-01-related-product-04.jpg",
+    "description": "Stylish t-shirt featuring unique artwork and designs."
+  },
+  {
+    "id": "6",
+    "name": "Earthen Bottle",
+    "price": 29.99,
+    "imageUrl": "https://tailwindcss.com/plus-assets/img/ecommerce-images/category-page-04-image-card-01.jpg",
+    "description": "Stylish earthen bottle with a unique design."
+  },
+  {
+    "id": "7",
+    "name": "Nomad Tumbler",
+    "price": 39.99,
+    "imageUrl": "https://tailwindcss.com/plus-assets/img/ecommerce-images/category-page-04-image-card-02.jpg",
+    "description": "Durable tumbler perfect for on-the-go hydration."
+  },
+  {
+    "id": "8",
+    "name": "Brass Scissors",
+    "price": 39.99,
+    "imageUrl": "https://tailwindcss.com/plus-assets/img/ecommerce-images/category-page-04-image-card-07.jpg",
+    "description": "Durable scissors with a brass finish, perfect for any crafting project."
+  }
+]

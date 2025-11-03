@@ -12,48 +12,79 @@ ng serve
 
 Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
 
-## Code scaffolding
+## Folder Structure
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+suma/
+├── src/
+│   ├── app/
+│   │   ├── core/                        # Core functionality
+│   │   │   ├── api/                     # API configuration
+│   │   │   │   └── api.ts               # Base API URL
+│   │   │   ├── layout/                  # Layout components
+│   │   │   │   ├── header-component.ts  # Header component
+│   │   │   │   ├── header-component.html
+│   │   │   │   └── nav-router-link/     # Navigation link component
+│   │   │   └── utils/                   # Core utilities
+│   │   ├── features/                    # Feature modules
+│   │   │   ├── contact/                 # Contact feature
+│   │   │   │   ├── contact-page.ts      # Contact page component
+│   │   │   │   ├── contact-page.html
+│   │   │   │   ├── components/          # Contact-specific components
+│   │   │   │   └── services/            # Contact services
+│   │   │   ├── home/                    # Home feature
+│   │   │   │   ├── home-page.ts         # Home page component
+│   │   │   │   └── home-page.html
+│   │   │   └── product/                 # Product feature
+│   │   │       ├── components/          # Product components
+│   │   │       │   ├── cart-card/       # Cart item component
+│   │   │       │   └── product-card/    # Product card component
+│   │   │       ├── models/              # Product models
+│   │   │       │   └── Product.ts       # Product interface
+│   │   │       ├── pages/               # Product pages
+│   │   │       │   ├── cart-page/       # Shopping cart page
+│   │   │       │   ├── product/         # Single product page
+│   │   │       │   └── products/        # Product list page
+│   │   │       └── services/            # Product services
+│   │   │           ├── product.ts       # Single product service
+│   │   │           └── products.ts      # Products service (state mgmt)
+│   │   ├── shared/                      # Shared components & services
+│   │   │   ├── components/              # Reusable components
+│   │   │   │   ├── button/              # Button component
+│   │   │   │   ├── Input/               # Input component
+│   │   │   │   ├── loading/             # Loading component
+│   │   │   │   ├── error-pages/         # Error page components
+│   │   │   │   │   └── not-found/       # 404 page
+│   │   │   │   └── index.ts             # Component exports
+│   │   │   └── services/                # Shared services
+│   │   ├── app.config.ts                # Application configuration
+│   │   ├── app.routes.ts                # Route definitions
+│   │   ├── app.ts                       # Root component
+│   │   ├── app.html                     # Root template
+│   │   └── app.css                      # Root styles
+│   ├── assets/                          # Static assets
+│   │   ├── img1.png                     # Images
+│   │   └── mocks/                       # Mock data
+│   │       └── products.json            # Product mock data
+│   ├── environments/                    # Environment configurations
+│   │   ├── environment.ts               # Production environment
+│   │   └── environment.development.ts   # Development environment
+│   ├── index.html                       # Main HTML file
+│   ├── main.ts                          # Application entry point
+│   └── styles.css                       # Global styles
+├── public/                              # Public static files
+├── .github/                            # GitHub configuration
+├── angular.json                        # Angular CLI configuration
+├── tsconfig.json                       # TypeScript configuration
+├── package.json                        # Dependencies
+└── README.md                           # Project documentation
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### Architecture Highlights
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- **Feature-based structure**: Each feature (contact, home, product) has its own folder with components, services, and models
+- **Signal-based state management**: Uses Angular signals for reactive state management
+- **Standalone components**: All components are standalone (no NgModules)
+- **Zone-less change detection**: Modern Angular performance optimization
+- **Shared components**: Reusable UI components in the shared folder
+- **Core services**: Application-wide services and utilities in the core folder

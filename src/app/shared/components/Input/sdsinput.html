@@ -1,0 +1,21 @@
+<div class="flex flex-col w-full">
+  @if(label()){
+  <label class="mb-1 text-sm font-medium text-gray-700">{{ label() }}</label>
+
+  }
+  <input
+    [type]="type()"
+    [value]="value()"
+    (input)="value.set($event.target.value)"
+    [placeholder]="placeholder()"
+    [class]="inputClasses"
+    (keyup)="onChangeValue.emit($event.target.value)"
+    class="rounded-lg px-3 py-2 text-gray-800 outline-none transition duration-150"
+  />
+  @if(variant() === 'error' && errorMessage()){
+  <p class="mt-1 text-sm text-red-500">
+    {{ errorMessage() }}
+  </p>
+
+  }
+</div>
